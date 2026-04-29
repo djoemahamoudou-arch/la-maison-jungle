@@ -1,0 +1,22 @@
+.Cart {
+    padding: 24px 32px;
+    background-color: #31b572;
+}
+
+.title {
+    margin-top: 0;
+    color: white;
+}
+
+.list {
+    margin: 0;
+    padding-left: 0;
+    color: white;
+    list-style: none;
+}
+
+.total {
+    margin-bottom: 0;
+    font-weight: bold;
+    color: white;
+}

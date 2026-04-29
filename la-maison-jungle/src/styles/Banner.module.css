@@ -1,0 +1,31 @@
+/*
+Mise en forme du composant Banner.
+*/
+
+.banner {
+    display: flex;
+    align-items: center;
+    padding: 32px;
+    border-bottom: 7px solid #9cd7b9;
+    background-color: rgb(221, 225, 225);
+}
+
+.banner-banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.banner-logo {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #41856a;
+}
+
+.banner-title {
+    font-family: georgia,'serif';
+    margin: 25px;
+    color: #83d6ac;
+}
