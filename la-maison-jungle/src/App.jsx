@@ -1,5 +1,5 @@
 // Import du hook `useState` depuis React.
-// Il permet de gérer un état local dans un composant.
+// Il permet de gerer un etat local dans un composant.
 import { useState } from 'react'
 
 // Import du logo React depuis le dossier des assets.
@@ -10,35 +10,52 @@ import reactLogo from './assets/react.svg'
 // Comme pour le logo React, il peut servir dans le rendu visuel.
 import viteLogo from './assets/vite.svg'
 
-// Import de l'image principale (hero image) utilisée pour la mise en page ou la présentation.
+// Import de l'image principale (hero image) utilisee pour la mise en page ou la presentation.
 import heroImg from './assets/hero.png'
 
-// Import du fichier CSS principal associé à ce composant.
+// Import du fichier CSS principal associe a ce composant.
 import './App.css'
 
 // Import du composant `Banner`.
-// Ce composant sera affiché à l'intérieur de l'application.
+// Ce composant sera affiche a l'interieur de l'application.
 import Banner from './components/Banner'
 
 // Je vais importer le composant Cart
-
 import Cart from './components/Cart'
+
+
+// Je vais importer le composant Shopping
+import ShoppingList from './components/ShoppingList'
+
+
+import styles from './styles/banner.module.css'
+
+
+// J'importe la photo de fleur pour l'utiliser comme logo.
+import logo from './assets/fleur.jpg'
+
 
 // J'ai declarer le composant principal de l'application.
 function App() {
 
-  // Le composant retourne ici le rendu JSX affiché à l'écran.
+  // Le composant retourne ici le rendu JSX affiche a l'ecran.
   return (
     // Les balises vides `<> </>` sont des fragments React.
-    // Elles permettent de regrouper plusieurs éléments sans ajouter de balise HTML inutile.
+    // Elles permettent de regrouper plusieurs elements sans ajouter de balise HTML inutile.
     <>
       {/* Affichage du composant Banner */}
-      <Banner />
+     <Banner>
+     <img src={logo} alt="Logo de la maison" className={styles['banner-logo']} />
+     <h1 className={styles['banner-title']}>Bienvenue a la maison</h1>
+      </Banner>
 
       <Cart/>
+  
+     <ShoppingList/>
+
     </>
   )
 }
 
-// Export du composant App pour qu'il puisse être utilisé dans le point d'entrée de l'application.
+// Export du composant App pour qu'il puisse etre utilise dans le point d'entree de l'application.
 export default App

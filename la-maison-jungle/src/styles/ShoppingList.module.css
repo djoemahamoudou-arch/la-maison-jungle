@@ -1,0 +1,56 @@
+/* Mise en forme de ma page */
+
+.img-plant-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+    padding: 0;
+    margin: 24px;
+}
+
+.style-imjPlantItem {
+    padding: 20px 16px;
+    border-radius: 18px;
+    border: 1px solid #d8e5d0;
+    background: linear-gradient(160deg, #fffdf7 0%, #eef7e8 100%);
+    text-align: center;
+    box-shadow: 0 12px 24px rgba(44, 74, 52, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.style-imjPlantItem:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 28px rgba(44, 74, 52, 0.14);
+}
+
+.plant-name {
+    display: block;
+    margin-bottom: 12px;
+    color: #274430;
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+.plant-category {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #f3eadb;
+    color: #7a634b;
+    font-size: 14px;
+    text-transform: capitalize;
+}
+
+.plant-sale {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #2f8f57;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
