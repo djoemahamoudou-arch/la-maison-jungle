@@ -13,6 +13,7 @@ import viteLogo from './assets/vite.svg'
 // Import de l'image principale (hero image) utilisee pour la mise en page ou la presentation.
 import heroImg from './assets/hero.png'
 
+
 // Import du fichier CSS principal associe a ce composant.
 import './App.css'
 
@@ -23,12 +24,25 @@ import Banner from './components/Banner'
 // Je vais importer le composant Cart
 import Cart from './components/Cart'
 
+// Je vais importer le composant QuestionForm
+import QuestionForm from './components/QuestionForm'
+
 
 // Je vais importer le composant Shopping
 import ShoppingList from './components/ShoppingList'
 
-
+// j'ai importer banner.module.css pour pouvoir utiliser les styles de la bannière dans le composant App.
 import styles from './styles/banner.module.css'
+
+// Import du composant `Footer` qui affiche la banniere de l'application.
+import Footer from './components/Footer'
+
+
+//J'import le composant Footer.module.css pour pouvoir l'afficher dans le composant App.
+import './styles/Footer.module.css'
+
+
+
 
 
 // J'importe la photo de fleur pour l'utiliser comme logo.
@@ -52,6 +66,10 @@ function App() {
       <Cart/>
   
      <ShoppingList/>
+     
+      <QuestionForm/>
+
+      <Footer/>
 
     </>
   )

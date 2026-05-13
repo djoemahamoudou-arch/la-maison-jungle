@@ -2,12 +2,17 @@
 
 import styles from '../styles/ShoppingList.module.css'
 
-import CareScale from './CareScale'
+import PlantItem from './PlantItem'
+import monsteraCover from '../assets/aarn-giri-3tYZjGSBwbk-unsplash.jpg'
+import ficusCover from '../assets/ficus lyrata.jpg'
+import pothosCover from '../assets/pothos argente.jpg'
+import yuccaCover from '../assets/yucas.jpg'
+import palmierCover from '../assets/palmier.jpg'
 
 // `planListe` est un tableau d'objets.
 // Chaque objet represente une plante avec ses informations.
 const planListe = [
-    // Exemple d'une plante avec ses proprietes.
+    // Exemple d'une plante avec ses proprietes.q
     {
         // Nom de la plante.
         name: 'montsera',
@@ -20,7 +25,8 @@ const planListe = [
         // Indique si la plante est en offre speciale.
         isSpecialOffer: true ,
         light : 5,
-        water: 1
+        water: 1,
+        cover: monsteraCover
     },
 
     {
@@ -30,7 +36,8 @@ const planListe = [
         isBestSale: true,
         isSpecialOffer: true ,
         light : 1,
-        water: 2
+        water: 2,
+        cover: ficusCover
     },
 
     {
@@ -40,7 +47,8 @@ const planListe = [
         isBestSale: false,
         isSpecialOffer: true,
         light : 2,
-        water: 3
+        water: 3,
+        cover: pothosCover
     },
 
     {
@@ -50,7 +58,8 @@ const planListe = [
         isBestSale: true,
         isSpecialOffer: true,
         light : 4,
-        water: 4
+        water: 4,
+        cover: yuccaCover
     },
 
     {
@@ -60,7 +69,8 @@ const planListe = [
         isBestSale: false,
         isSpecialOffer: true,
         light:6,
-        water : 1
+        water : 1,
+        cover: palmierCover
     }
 ]
 
@@ -73,20 +83,16 @@ const ShoppingList = () => {
         <ul className={styles['img-plant-list']}>
             {
                 // On parcourt la liste pour creer un element <li> par plante.
-                planListe.map((plant) => (
-                    <li key={plant.id} className={styles['style-imjPlantItem']}>
-                        <strong className={styles['plant-name']}>{plant.name}</strong>
-                        <span className={styles['plant-category']}>{plant.category}</span>
-                        {/* "solde" s'affiche uniquement si la plante est marquee comme best sale. */}
-                        {plant.isBestSale && <span className={styles['plant-sale']}>solde</span>}
-
-                        {/* On envoie la valeur `light` pour afficher le niveau de lumiere. */}
-                        <CareScale careType="light" scaleValue={plant.light} />
-
-                        {/* On envoie la valeur `eau` pour afficher le niveau d'arrosage. */}
-                        <CareScale careType="water" scaleValue={plant.water} />
-                        
-                    </li>
+                planListe.map(({ id, name, cover, water, light, isBestSale }) => (
+                    <PlantItem
+                        key={id}
+                        id={id}
+                        cover={cover}
+                        name={name}
+                        water={water}
+                        light={light}
+                        isBestSale={isBestSale}
+                    />
                 ))
             }
         </ul>
